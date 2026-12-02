@@ -1,119 +1,72 @@
+<h1 align="center">Spare.io</h1>
+
 <p align="center">
-  <img src="docs/media/banner.svg" alt="Spare io: a new front end for RayNeo iO glasses" width="100%">
+  让雷鸟 iO 变成真正的 AI 眼镜。<br>
+  开源启动器、眼镜应用 SDK 和创意工坊，人人都能给眼镜写应用。
 </p>
 
 <p align="center">
-  <b>A new launcher UI for RayNeo iO smart glasses.</b><br>
-  This repository is the open UI layer: pages, animations and the app SDK header. Source-available, non-commercial.
+  <a href="https://spare.cool/io"><b>下载 App</b></a> ·
+  <a href="https://spare.cool/dev/"><b>开发者平台</b></a> ·
+  <a href="https://spare.cool/dev/docs">文档</a> ·
+  <a href="README.en.md">English</a>
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="License: PolyForm Noncommercial" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-22E05A?style=flat-square"></a>
-  <img alt="Commercial use not permitted" src="https://img.shields.io/badge/commercial%20use-not%20permitted-C62828?style=flat-square">
-  <img alt="Unofficial" src="https://img.shields.io/badge/unofficial-not%20affiliated%20with%20RayNeo-555?style=flat-square">
+  <img src="docs/media/app-grid-focus.gif" alt="启动器 App 网格与弹簧焦点" width="540">
 </p>
 
-<p align="center">
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="#get-the-full-version">Get the full version</a> ·
-  <a href="#whats-in-this-repository">What's here</a> ·
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#support-spare-io">Support</a>
-</p>
+## 功能
 
-<p align="center">
-  <img src="docs/media/app-grid-focus.gif" alt="App grid with spring bubble focus" width="540">
-  <br><sub>The 3 × 2 app grid with its spring "bubble" focus, rendered on a computer from the C code in this repository.</sub>
-</p>
-
-> [!WARNING]
-> **Unofficial project.** Spare io is not affiliated with, endorsed by or sponsored by RayNeo. This repository contains no RayNeo firmware, app code, images or fonts.
-
-## Get the full version
-
-The complete Spare io (glasses system, one-tap updates, live captions and translation, navigation, music, AI assistant) ships in the **Spare io** iPhone app. No building required. Downloads and news: **[spare.cool/en/io](https://spare.cool/en/io)**.
-
-Only trust links published there. Any other app called "Spare io", or a paid copy, is not ours.
-
-## What's in this repository
-
-| What | Where |
-|---|---|
-| Launcher pages: time page, control center, 3 × 2 app page, in-app card | `firmware/apps/frontend-v1/` |
-| Page state machine, app registry, spring animation | `fe_state.c`, `fe_registry.c`, `fe_spring.h` |
-| Original icons and glyphs (SVG sources) | `firmware/apps/frontend-v1/assets/` |
-| Host LVGL preview renderer | `firmware/apps/frontend-v1/backend-lvgl/host/` |
-| Glasses app SDK header | `firmware/sdk/sg_sdk.h` |
-| Spare Workshop developer kit: SpareScript guide, app format, starter template, example app | `workshop/` |
-
-The glasses runtime, phone link, firmware tooling and feature apps are not part of this repository.
+- **Nova 助手**：说「小雷小雷」，问天气、路线、待办，答案出现在眼前。
+- **任意 App 的歌词**：QQ 音乐、网易云、Spotify 正在放的歌都能显示和控制。
+- **导航**：转向提示跟着头转，快到路口自动亮屏。
+- **实时字幕与翻译、全天智记、提词器**。
+- **创意工坊**：社区做的应用一键装到眼镜上。
+- **多种操作**：眼镜旋钮、Apple Watch 表冠、手环手势。
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="docs/media/control-center.gif" alt="Sliding from the time page into the control center" width="100%"><br>
-      <b>Control center</b><br>
-      Brightness and volume sliders, Do Not Disturb, Bluetooth and battery tiles, all driven by the crown.
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/media/app-page-slide.gif" alt="Paging through the app grid" width="100%"><br>
-      <b>Launcher</b><br>
-      3 columns × 2 rows, six icons per page, spring bubble focus, neighbour fades, no-overshoot paging.
-    </td>
+    <td width="50%"><img src="docs/media/control-center.gif" alt="控制中心" width="100%"></td>
+    <td width="50%"><img src="docs/media/app-page-slide.gif" alt="App 网格翻页" width="100%"></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="docs/media/in-app-card.gif" alt="In-app Back / Control center / Exit card" width="100%"><br>
-      <b>One in-app card</b><br>
-      Click inside any app for a three-button card: Back, Control center, Exit.
-    </td>
-    <td width="50%" valign="top">
-      <b>One set of controls</b><br>
-      Rotate to move focus, click to confirm, long-press for the AI assistant. No double-clicks, no hidden gestures. Details in <a href="docs/frontend-v1.md">docs/frontend-v1.md</a> (Chinese).
-    </td>
+    <td><b>控制中心</b>：亮度、音量、勿扰、蓝牙、电量，全部用旋钮操作。</td>
+    <td><b>启动器</b>：3 × 2 网格，弹簧焦点，翻页不过冲。</td>
   </tr>
 </table>
 
-## Quick start
+## 给眼镜写应用
 
-Needs macOS with the Xcode command line tools.
+不需要懂固件，也不需要开发板。
 
-```sh
-git clone https://github.com/owenc1122/spare-io.git && cd spare-io
+1. 在 [spare.cool/dev](https://spare.cool/dev/) 用 Spare 账号登录。
+2. 让 AI 编程助手（Claude Code、Codex、Cursor 等）接上 `spare-workshop` MCP，说「帮我做一个番茄钟」。
+3. 在模拟器里看效果，装到自己眼镜上试，然后提交上架。
 
-# Unit tests for the state machine and pages (ASan + UBSan)
-make -C firmware/apps/frontend-v1 test
+指南、模板和示例都在 [`workshop/`](workshop/)。
 
-# Render every page and transition into build/frontend-preview/
-# Needs Noto Sans SC: put NotoSansSC-Regular.ttf and NotoSansSC-Bold.ttf in fonts/, or set NOTO_SC_DIR
-make -C firmware/apps/frontend-v1 preview
-```
+## 仓库内容
 
-## Connect your own agent
+| 目录 | 内容 |
+|---|---|
+| [`workshop/`](workshop/) | 创意工坊开发套件：指南、模板、番茄钟示例 |
+| [`agent-bridge/`](agent-bridge/) | 把自己的 Agent（Claude Code、Codex、Ollama 等）接成眼镜助手 |
+| [`firmware/apps/frontend-v1/`](firmware/apps/frontend-v1/) | 启动器界面（C + LVGL） |
+| [`firmware/sdk/`](firmware/sdk/) | 眼镜原生 App SDK 接口 |
 
-Use your own agent (Codex CLI, Claude Code, OpenClaw, Ollama or any OpenAI-compatible endpoint) as the glasses assistant: [`agent-bridge/`](agent-bridge/) is a small reference bridge, and the wire format is documented in [docs/agent/PROTOCOL.md](docs/agent/PROTOCOL.md) (Spare Agent Protocol v1).
+相关项目：[rayneo-io-on-mac](https://github.com/owenc1122/rayneo-io-on-mac)，在 Mac 上模拟雷鸟 iO 眼镜。
 
-## Build apps for the glasses
+## 参与
 
-Write your own glasses apps in SpareScript and publish them to the Spare Workshop. [`workshop/`](workshop/) has the developer guide, the app package and wire format, a starter template and a Pomodoro example with a phone control panel (`controls`). The full guide is also at <https://spare.cool/dev/docs> (Chinese).
+- 想要什么应用、遇到 bug：[Issues](https://github.com/owenc1122/spare-io/issues)
+- 提交代码或文档：[CONTRIBUTING.md](CONTRIBUTING.md)
+- 安全问题：[SECURITY.md](SECURITY.md)
 
-## Contributing
+如果 Spare.io 让你的眼镜更好用了，点个 ⭐ 或推荐给戴雷鸟眼镜的朋友。也可以[请我们喝杯咖啡](docs/media/support/)（[PayPal](https://paypal.me/SpareTecnology)），打赏是自愿支持，不附带商业授权。
 
-UI improvements, animation tweaks and bug reports are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first, and report security issues privately as described in [SECURITY.md](SECURITY.md).
+## 许可
 
-## Support Spare io
+[PolyForm Noncommercial 1.0.0](LICENSE)：可以个人使用、学习和做非商业分支；商用需书面授权（support@spare.cool）。Spare、Spare.io 名称和图标是 Technologie Spare inc. 的商标，见 [TRADEMARKS.zh-CN.md](TRADEMARKS.zh-CN.md)。
 
-Spare io is built by a small team, one late night at a time. If it made your glasses a little nicer, you can buy us a coffee ☕ at **[paypal.me/SpareTecnology](https://paypal.me/SpareTecnology)** (Technologie Spare inc.). A ⭐ star or telling a friend who wears RayNeo glasses helps just as much.
-
-<sub>Tips are voluntary support, not a purchase, and come with no commercial licence or service commitment.</sub>
-
-## License
-
-This repository is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
-
-- **Allowed:** personal use, study, research, and non-commercial forks and contributions.
-- **Not allowed without written permission:** selling it, bundling it into paid hardware or services, or monetising it with ads or subscriptions. This also covers rewrites, ports and AI-generated derivatives of this code.
-- **Brand:** the Spare and Spare io names, logos and icons are trademarks of Technologie Spare inc. See [TRADEMARKS.md](TRADEMARKS.md).
-- **Commercial licensing:** support@spare.cool.
-
-RayNeo is a trademark of its respective owner and is used here only to describe compatibility. Third-party notices are in [NOTICE](NOTICE).
+Spare.io 是非官方项目，与雷鸟（RayNeo）没有隶属或合作关系，不含任何雷鸟固件、代码、图片或字体。
