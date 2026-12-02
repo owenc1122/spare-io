@@ -13,26 +13,34 @@
 </p>
 
 <p align="center">
-  <img src="docs/media/app-grid-focus.gif" alt="启动器 App 网格与弹簧焦点" width="540">
+  <img src="docs/media/glasses/nav-3d.png" alt="眼镜上的 3D 导航" width="720">
 </p>
 
 ## 功能
 
-- **Nova 助手**：说「小雷小雷」，问天气、路线、待办，答案出现在眼前。
-- **任意 App 的歌词**：QQ 音乐、网易云、Spotify 正在放的歌都能显示和控制。
-- **导航**：转向提示跟着头转，快到路口自动亮屏。
-- **实时字幕与翻译、全天智记、提词器**。
-- **创意工坊**：社区做的应用一键装到眼镜上。
-- **多种操作**：眼镜旋钮、Apple Watch 表冠、手环手势。
+<table>
+  <tr>
+    <td width="50%"><img src="docs/media/glasses/nav-2d.png" alt="2D 导航：进入环岛" width="100%"></td>
+    <td width="50%"><img src="docs/media/glasses/music.png" alt="音乐与歌词" width="100%"></td>
+  </tr>
+  <tr>
+    <td><b>导航</b>：2D / 3D 地图、路口放大，快到路口自动亮屏。</td>
+    <td><b>任意 App 的歌词</b>：QQ 音乐、网易云、Spotify 正在放的歌都能显示和控制。</td>
+  </tr>
+</table>
+
+还有 Nova 助手、实时字幕与翻译、录音与全天智记、提词器，以及 Apple Watch 表冠和手环手势操作。
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/media/control-center.gif" alt="控制中心" width="100%"></td>
-    <td width="50%"><img src="docs/media/app-page-slide.gif" alt="App 网格翻页" width="100%"></td>
+    <td width="33%"><img src="docs/media/app/home.jpg" alt="App 首页" width="100%"></td>
+    <td width="33%"><img src="docs/media/app/workshop.jpg" alt="创意工坊" width="100%"></td>
+    <td width="33%"><img src="docs/media/app/nova.jpg" alt="Nova" width="100%"></td>
   </tr>
   <tr>
-    <td><b>控制中心</b>：亮度、音量、勿扰、蓝牙、电量，全部用旋钮操作。</td>
-    <td><b>启动器</b>：3 × 2 网格，弹簧焦点，翻页不过冲。</td>
+    <td align="center"><sub>手机 App：控制中心与眼镜状态</sub></td>
+    <td align="center"><sub>创意工坊：一键给眼镜装应用</sub></td>
+    <td align="center"><sub>Nova：一句话让云电脑替你办事</sub></td>
   </tr>
 </table>
 
