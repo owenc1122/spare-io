@@ -9,6 +9,7 @@
   <a href="https://spare.cool/io"><b>下载 App</b></a> ·
   <a href="https://spare.cool/dev/"><b>开发者平台</b></a> ·
   <a href="https://spare.cool/dev/docs">文档</a> ·
+  <a href="OPEN.md">开放能力</a> ·
   <a href="README.en.md">English</a>
 </p>
 
@@ -53,6 +54,8 @@
 3. 在模拟器里看效果，装到自己眼镜上试，然后提交上架。
 
 指南、模板和示例都在 [`workshop/`](workshop/)。
+
+**能做到什么？** 自己设计眼镜画面、联网拿数据、用手机的位置和天气、在手机上做设置面板、免费云端空间，都已经能用。表盘、主页小卡片、自定义导航路线、读正在放的歌、头部手势、连心率带等外接设备、手机小组件……正在陆续开放。完整清单见 **[开放能力清单](OPEN.md)**。
 
 ## 仓库内容
 
