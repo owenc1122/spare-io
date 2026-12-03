@@ -15,7 +15,8 @@
 
 <p align="center">
   <a href="README.md">简体中文</a> ·
-  <a href="https://spare.cool/dev/docs/en"><b>API list &amp; docs</b></a> ·
+  <a href="API.md"><b>API reference</b></a> ·
+  <a href="https://spare.cool/dev/docs/en">Docs</a> ·
   <a href="#get-the-full-version">Get the full version</a> ·
   <a href="#whats-in-this-repository">What's here</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -28,7 +29,7 @@
 </p>
 
 > [!TIP]
-> **Building apps for the glasses?** Everything developers can do (watch faces, home cards, custom navigation routes, now-playing and lyrics, head gestures, external Bluetooth sensors, phone pages, built-in AI and more) is listed in the **[developer docs](https://spare.cool/dev/docs/en)** and in **[OPEN.md](OPEN.md)** (Chinese). No account needed to build and run your own apps; sign in only to publish to the Workshop.
+> **Building apps for the glasses?** Everything developers can do (watch faces, home cards, custom navigation routes, now-playing and lyrics, head gestures, external Bluetooth sensors, phone pages, built-in AI and more) is listed in the **[developer docs](https://spare.cool/dev/docs/en)** and in the full API reference **[API.md](API.md)** (event / builtin / request-kind / manifest / permission tables). No account needed to build and run your own apps; sign in only to publish to the Workshop.
 
 > [!WARNING]
 > **Unofficial project.** Spare.io is not affiliated with, endorsed by or sponsored by RayNeo. This repository contains no RayNeo firmware, app code, images or fonts.

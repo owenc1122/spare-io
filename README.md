@@ -9,7 +9,8 @@
   <a href="https://spare.cool/io"><b>下载 App</b></a> ·
   <a href="https://spare.cool/dev/"><b>开发者平台</b></a> ·
   <a href="https://spare.cool/dev/docs">文档</a> ·
-  <a href="OPEN.md"><b>接口清单</b></a> ·
+  <a href="API.md"><b>接口清单 API</b></a> ·
+  <a href="OPEN.md">开放能力</a> ·
   <a href="README.en.md">English</a>
 </p>
 
@@ -19,7 +20,7 @@
 
 ## 开放能力一览
 
-> 📋 **完整接口清单：[OPEN.md](OPEN.md)** · 开发文档：[spare.cool/dev/docs](https://spare.cool/dev/docs)
+> 📋 **接口清单（函数名、参数、权限）：[API.md](API.md)** · 大白话版：[OPEN.md](OPEN.md) · 在线文档：[spare.cool/dev/docs](https://spare.cool/dev/docs)
 
 | 能做什么 | 举例 |
 |---|---|
@@ -74,7 +75,7 @@
 
 指南、模板和示例都在 [`workshop/`](workshop/)。
 
-**能做到什么？** 见上面的[开放能力一览](#开放能力一览)和完整的 **[接口清单](OPEN.md)**。
+**能做到什么？** 见上面的[开放能力一览](#开放能力一览)和完整的 **[接口清单 API.md](API.md)**。
 
 ## 仓库内容
 
